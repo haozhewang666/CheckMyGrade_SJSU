@@ -1,0 +1,31 @@
+professor_id,name,rank,course_id
+svetlana.gao0@sjsu.edu,Svetlana Gao,Lecturer,BIO101
+helen.liu1@sjsu.edu,Helen Liu,Assistant Professor,BUS220
+amit.reddy2@sjsu.edu,Amit Reddy,Associate Professor,CS146
+qian.zhang3@sjsu.edu,Qian Zhang,Professor,CHEM110
+olga.sato4@sjsu.edu,Olga Sato,Lecturer,DATA200
+charlie.petrov5@sjsu.edu,Charlie Petrov,Associate Professor,MATH161
+li.haddad6@sjsu.edu,Li Haddad,Assistant Professor,BUS220
+hao.bose7@sjsu.edu,Hao Bose,Associate Professor,HIST210
+takumi.matsumoto8@sjsu.edu,Takumi Matsumoto,Professor,BUS220
+hassan.lin9@sjsu.edu,Hassan Lin,Assistant Professor,ENG201
+noor.liu10@sjsu.edu,Noor Liu,Associate Professor,HIST210
+nikolai.kapoor11@sjsu.edu,Nikolai Kapoor,Senior Lecturer,CMPE180
+arjun.vasiliev12@sjsu.edu,Arjun Vasiliev,Lecturer,HIST210
+natalia.ivanov13@sjsu.edu,Natalia Ivanov,Associate Professor,DATA200
+ivan.matsumoto14@sjsu.edu,Ivan Matsumoto,Associate Professor,DATA200
+jae.joshi15@sjsu.edu,Jae Joshi,Assistant Professor,CHEM110
+kenta.volkov16@sjsu.edu,Kenta Volkov,Assistant Professor,ENG201
+ian.chen17@sjsu.edu,Ian Chen,Lecturer,BUS220
+jae.johnson18@sjsu.edu,Jae Johnson,Assistant Professor,BUS220
+omar.huang19@sjsu.edu,Omar Huang,Assistant Professor,HIST210
+ivan.smith20@sjsu.edu,Ivan Smith,Senior Lecturer,MATH161
+rina.han21@sjsu.edu,Rina Han,Senior Lecturer,ENG201
+ian.chen22@sjsu.edu,Ian Chen,Lecturer,PHYS150
+ilya.liu23@sjsu.edu,Ilya Liu,Lecturer,DATA200
+nikolai.wang24@sjsu.edu,Nikolai Wang,Lecturer,PHYS150
+helen.singh25@sjsu.edu,Helen Singh,Senior Lecturer,ART130
+arjun.gupta26@sjsu.edu,Arjun Gupta,Lecturer,CMPE180
+fatima.batra27@sjsu.edu,Fatima Batra,Assistant Professor,BIO101
+natalia.wu28@sjsu.edu,Natalia Wu,Professor,EE282
+yan.park29@sjsu.edu,Yan Park,Professor,BIO101

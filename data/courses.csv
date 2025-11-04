@@ -1,0 +1,13 @@
+course_id,course_name,description
+DATA200,Data Science,Foundations of data science with Python
+CS146,Data Structures,Analysis and implementation of data structures
+MATH161,Statistics,Probability and statistical inference
+EE282,Machine Learning,Signals & ML applications
+CMPE180,Database Systems,Relational databases and SQL
+BIO101,Biology,Introductory biology
+BUS220,Business Analytics,Analytics for business decisions
+PHYS150,Physics I,Classical mechanics
+CHEM110,Chemistry,General chemistry principles
+ART130,Design Thinking,Human-centered design principles
+ENG201,Academic Writing,Advanced composition
+HIST210,World History,Modern world history
